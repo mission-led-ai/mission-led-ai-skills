@@ -1,0 +1,8 @@
+{
+  "name": "mission-led-ai",
+  "description": "Claude reads your Mission-Led AI vault and asks you questions, one at a time, to help you get clear on your Big Idea.",
+  "license": "MIT",
+  "author": {
+    "name": "Mission-Led AI"
+  }
+}

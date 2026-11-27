@@ -1,0 +1,16 @@
+{
+  "name": "mission-led-ai-skills",
+  "owner": {
+    "name": "Mission-Led AI"
+  },
+  "metadata": {
+    "description": "Skills for members of Mission-Led AI: Claude works with you inside your own Mission-Led AI vault."
+  },
+  "plugins": [
+    {
+      "name": "mission-led-ai",
+      "source": "./plugins/mission-led-ai",
+      "description": "Claude reads your Mission-Led AI vault and asks you questions, one at a time, to help you get clear on your Big Idea."
+    }
+  ]
+}
