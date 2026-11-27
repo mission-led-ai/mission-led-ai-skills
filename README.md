@@ -6,13 +6,13 @@ Skills for members of Mission-Led AI. Claude reads your own Mission-Led AI vault
 
 1. Open the Claude desktop app and sign in. You need a paid Claude plan.
 2. Open the **Code** tab and choose your **Mission-Led AI Vault** folder.
-3. Click the **+** next to the box where you type, then **Add plugins**. Add the marketplace `davidrflaing/mission-led-ai-skills`, then install **mission-led-ai**.
+3. Click the **+** next to the box where you type, then **Add plugins**. Add the marketplace `mission-led-ai/mission-led-ai-skills`, then install **mission-led-ai**.
 4. Type: *Read my notes and ask me questions.*
 
 If you use Claude Code in a terminal instead, open it in your vault folder and type:
 
 ```
-/plugin install mission-led-ai --marketplace davidrflaing/mission-led-ai-skills
+/plugin install mission-led-ai --marketplace mission-led-ai/mission-led-ai-skills
 ```
 
 Claude asks before it saves anything into your notes. Say yes when it asks to edit a note in your vault.
